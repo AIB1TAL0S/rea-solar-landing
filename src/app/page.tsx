@@ -1,3 +1,5 @@
+"use client";
+
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   DASH_TARGETS,
@@ -11,8 +13,8 @@ import {
   T_END,
   TOTAL_C0_FRAMES,
   type LayerKey,
-} from './solarData';
-import { Drawers, type DrawerMode } from './components/Drawers';
+} from '../solarData';
+import { Drawers, type DrawerMode } from '../components/Drawers';
 
 const clamp = (v: number, lo: number, hi: number) => (v < lo ? lo : v > hi ? hi : v);
 const easeInOut = (x: number) => (x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);

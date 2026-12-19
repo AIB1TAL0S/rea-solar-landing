@@ -8,8 +8,6 @@
   --slate: #3c4a58;
   --page: #0f1a14;
   --stage: #1b2a1d;
-  --serif: "Fraunces", Georgia, serif;
-  --sans: "Manrope", system-ui, -apple-system, sans-serif;
   --u: min(calc(100vw / 1440), calc(100vh / 900));
 }
 
@@ -24,7 +22,7 @@
   body {
     background: var(--page);
     color: #fff;
-    font-family: var(--sans);
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
@@ -264,7 +262,7 @@ a.brand {
 }
 
 a.brand b {
-  font-family: var(--serif);
+  font-family: var(--font-fraunces), Georgia, serif;
   font-weight: 400;
   font-size: calc(40 * var(--u));
   letter-spacing: 0.01em;
@@ -365,7 +363,7 @@ button.burger:hover i {
 }
 
 .eyebrow {
-  font-family: var(--serif);
+  font-family: var(--font-fraunces), Georgia, serif;
   font-weight: 400;
   font-size: calc(28 * var(--u));
   line-height: 1.1;
@@ -374,7 +372,7 @@ button.burger:hover i {
 }
 
 .h1 {
-  font-family: var(--serif);
+  font-family: var(--font-fraunces), Georgia, serif;
   font-weight: 400;
   font-size: calc(95 * var(--u));
   line-height: 0.98;
@@ -562,7 +560,7 @@ button.round i {
   top: calc(330 * var(--u));
   text-align: right;
   white-space: nowrap;
-  font-family: var(--serif);
+  font-family: var(--font-fraunces), Georgia, serif;
   font-weight: 400;
   font-size: calc(22 * var(--u));
   line-height: 1.05;
@@ -579,7 +577,7 @@ button.round i {
 
 #stat small {
   display: block;
-  font-family: var(--sans);
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
   font-size: calc(10 * var(--u));
   letter-spacing: 0.24em;
   font-weight: 500;

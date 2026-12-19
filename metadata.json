@@ -1,6 +1,0 @@
-{
-  "name": "REA Solar",
-  "description": "Scroll-driven drone ride showcasing rooftop solar panels, home battery storage, and night-time energy independence for a Queenslander home.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

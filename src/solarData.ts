@@ -23,10 +23,10 @@ export const TOTAL_C0_FRAMES = 192;
 export const STILLS: string[] = [
   '/assets/hero-first-frame.png',
   '/assets/hero-last-frame.png',
-  '/src/assets/images/solar_panel_macro_1797710116027.jpg',
-  '/src/assets/images/home_battery_garage_1797710115432.jpg',
-  '/src/assets/images/dusk_home_1797710118562.jpg',
-  '/src/assets/images/night_finale_1797710118002.jpg',
+  '/assets/images/solar_panel_macro_1797710116027.jpg',
+  '/assets/images/home_battery_garage_1797710115432.jpg',
+  '/assets/images/dusk_home_1797710118562.jpg',
+  '/assets/images/night_finale_1797710118002.jpg',
 ];
 
 export const LAYER_KEYS: LayerKey[][] = [

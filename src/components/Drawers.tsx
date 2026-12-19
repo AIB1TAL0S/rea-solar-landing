@@ -76,7 +76,7 @@ export function Drawers({ mode, onClose, onJumpTo, onOpenQuote }: DrawersProps) 
           <div className="flex items-center justify-between pb-6 border-b border-[rgba(247,236,216,0.14)]">
             <span
               className="text-xl tracking-wide text-[#f7ecd8]"
-              style={{ fontFamily: 'var(--serif)' }}
+              style={{ fontFamily: 'var(--font-fraunces), Georgia, serif' }}
             >
               {mode === 'quote' && 'Free Roof Assessment'}
               {mode === 'menu' && 'REA Solar'}
@@ -102,7 +102,7 @@ export function Drawers({ mode, onClose, onJumpTo, onOpenQuote }: DrawersProps) 
                   </div>
                   <h3
                     className="text-3xl text-white leading-tight mb-3"
-                    style={{ fontFamily: 'var(--serif)' }}
+                    style={{ fontFamily: 'var(--font-fraunces), Georgia, serif' }}
                   >
                     Assessment requested.
                   </h3>
@@ -223,7 +223,7 @@ export function Drawers({ mode, onClose, onJumpTo, onOpenQuote }: DrawersProps) 
                     </span>
                     <span
                       className="text-2xl text-white group-hover:text-[#f3b562] transition-colors"
-                      style={{ fontFamily: 'var(--serif)' }}
+                      style={{ fontFamily: 'var(--font-fraunces), Georgia, serif' }}
                     >
                       {ch.label}
                     </span>
@@ -299,7 +299,7 @@ export function Drawers({ mode, onClose, onJumpTo, onOpenQuote }: DrawersProps) 
                 <div className="py-8">
                   <h3
                     className="text-2xl text-white mb-3"
-                    style={{ fontFamily: 'var(--serif)' }}
+                    style={{ fontFamily: 'var(--font-fraunces), Georgia, serif' }}
                   >
                     Check your inbox.
                   </h3>
